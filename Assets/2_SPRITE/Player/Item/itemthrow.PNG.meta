@@ -1,0 +1,116 @@
+fileFormatVersion: 2
+guid: 40c7f9efcfcfdb54d91e4791b05b9bf0
+timeCreated: 1486362922
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: itemthrow_0
+    21300002: itemthrow_1
+    21300004: itemthrow_2
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: itemthrow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 163
+        height: 144
+      alignment: 9
+      pivot: {x: 0.6, y: 0.57}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -86.8, y: -82.08}
+        - {x: 65.2, y: -82.08}
+        - {x: 65.2, y: -16.080002}
+        - {x: 49.199997, y: 61.92}
+        - {x: -49.800003, y: 61.92}
+        - {x: -97.8, y: 45.92}
+        - {x: -97.8, y: -41.08}
+    - name: itemthrow_1
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 163
+        height: 144
+      alignment: 9
+      pivot: {x: 0.6, y: 0.57}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28.799988, y: 58.92}
+        - {x: -76.79999, y: 58.92}
+        - {x: -88.79999, y: 21.919998}
+        - {x: -88.79999, y: -31.080002}
+        - {x: -62.799988, y: -82.08}
+        - {x: 65.20001, y: -82.08}
+        - {x: 65.20001, y: -61.08}
+        - {x: -4.799988, y: 55.92}
+    - name: itemthrow_2
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 163
+        height: 144
+      alignment: 9
+      pivot: {x: 0.6, y: 0.57}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -77.79999, y: 59.92}
+        - {x: -87.79999, y: 32.92}
+        - {x: -87.79999, y: -80.08}
+        - {x: -79.79999, y: -82.08}
+        - {x: 64.20001, y: -82.08}
+        - {x: 64.20001, y: -63.08}
+        - {x: -9.799988, y: 45.92}
+        - {x: -30.799988, y: 59.92}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

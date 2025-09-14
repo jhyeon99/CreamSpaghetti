@@ -1,0 +1,200 @@
+fileFormatVersion: 2
+guid: ada5d45bfab008141b3726a13b0cff6f
+timeCreated: 1487158607
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: ingame_result_draw_0
+    21300002: ingame_result_draw_1
+    21300004: ingame_result_draw_2
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: ingame_result_draw_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1433
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -166.5, y: -77.5}
+        - {x: -167.5, y: -81.5}
+        - {x: -167.5, y: -118.5}
+        - {x: -166.5, y: -129.5}
+        - {x: -166.5, y: -131.5}
+        - {x: -45.5, y: -131.5}
+        - {x: -36.5, y: -107.5}
+        - {x: -36.5, y: 82.5}
+        - {x: -47.5, y: 107.5}
+        - {x: -86.5, y: 131.5}
+        - {x: -341.5, y: 131.5}
+        - {x: -341.5, y: -130.5}
+        - {x: -339.5, y: -131.5}
+        - {x: -254.5, y: -131.5}
+        - {x: -168.5, y: -86.5}
+        - {x: -171.5, y: -83.5}
+        - {x: -166.5, y: -79.5}
+      - - {x: 84.5, y: -131.5}
+        - {x: 122.5, y: -131.5}
+        - {x: 122.5, y: -114.5}
+        - {x: 121.5, y: -110.5}
+        - {x: 67.5, y: 131.5}
+        - {x: 33.5, y: 131.5}
+        - {x: 28.5, y: 117.5}
+        - {x: 18.5, y: 86.5}
+        - {x: -22.5, y: -100.5}
+        - {x: -22.5, y: -129.5}
+        - {x: -21.5, y: -131.5}
+        - {x: 14.5, y: -131.5}
+        - {x: 19.5, y: -122.5}
+        - {x: 28.5, y: -81.5}
+        - {x: 56.5, y: -96.5}
+      - - {x: 327.5, y: 30.5}
+        - {x: 341.5, y: 101.5}
+        - {x: 341.5, y: 131.5}
+        - {x: 294.5, y: 131.5}
+        - {x: 252.5, y: 125.5}
+        - {x: 250.5, y: 131.5}
+        - {x: 220.5, y: 131.5}
+        - {x: 173.5, y: 103.5}
+        - {x: 164.5, y: 131.5}
+        - {x: 125.5, y: 131.5}
+        - {x: 91.5, y: 95.5}
+        - {x: 91.5, y: 82.5}
+        - {x: 110.5, y: -55.5}
+        - {x: 127.5, y: -113.5}
+        - {x: 167.5, y: -131.5}
+        - {x: 207.5, y: -131.5}
+        - {x: 212.5, y: -111.5}
+        - {x: 256.5, y: -131.5}
+        - {x: 299.5, y: -131.5}
+    - name: ingame_result_draw_1
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 0
+        width: 1433
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -202.33331, y: 77.5}
+        - {x: -203.33331, y: 75.5}
+        - {x: -203.33331, y: -80.5}
+        - {x: -131.33331, y: -80.5}
+        - {x: -122.33331, y: -49.5}
+        - {x: -122.33331, y: 55.5}
+        - {x: -137.33331, y: 77.5}
+      - - {x: -101.33331, y: 77.5}
+        - {x: -101.33331, y: -80.5}
+        - {x: -27.333313, y: -80.5}
+        - {x: -27.333313, y: 60.5}
+        - {x: -37.333313, y: 77.5}
+      - - {x: -14.333313, y: -80.5}
+        - {x: 74.66669, y: -80.5}
+        - {x: 74.66669, y: -55.5}
+        - {x: 43.666687, y: 77.5}
+        - {x: 17.666687, y: 77.5}
+        - {x: -14.333313, y: -45.5}
+      - - {x: 178.66669, y: -80.5}
+        - {x: 203.66669, y: 39.5}
+        - {x: 203.66669, y: 77.5}
+        - {x: 178.66669, y: 77.5}
+        - {x: 172.66669, y: 39.5}
+        - {x: 152.66669, y: 77.5}
+        - {x: 76.66669, y: 77.5}
+        - {x: 76.66669, y: 53.5}
+        - {x: 99.66669, y: -75.5}
+        - {x: 102.66669, y: -80.5}
+        - {x: 121.66669, y: -80.5}
+        - {x: 125.66669, y: -76.5}
+        - {x: 137.66669, y: -80.5}
+    - name: ingame_result_draw_2
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 0
+        width: 1433
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -195.16663, y: 74.5}
+        - {x: -195.16663, y: -77.5}
+        - {x: -138.16663, y: -77.5}
+        - {x: -117.166626, y: -56.5}
+        - {x: -117.166626, y: 59.5}
+        - {x: -125.166626, y: 74.5}
+      - - {x: -97.166626, y: 74.5}
+        - {x: -97.166626, y: -76.5}
+        - {x: -95.166626, y: -77.5}
+        - {x: -26.166626, y: -77.5}
+        - {x: -26.166626, y: 57.5}
+        - {x: -40.166626, y: 74.5}
+      - - {x: 40.833374, y: 74.5}
+        - {x: 12.833374, y: 74.5}
+        - {x: -14.166626, y: -57.5}
+        - {x: -14.166626, y: -77.5}
+        - {x: 70.833374, y: -77.5}
+        - {x: 70.833374, y: -60.5}
+        - {x: 46.833374, y: 58.5}
+      - - {x: 72.833374, y: 74.5}
+        - {x: 72.833374, y: -8.5}
+        - {x: 82.833374, y: -77.5}
+        - {x: 172.83337, y: -77.5}
+        - {x: 195.83337, y: 21.5}
+        - {x: 195.83337, y: 74.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,286 @@
+fileFormatVersion: 2
+guid: 4eb03dc30b7c25d45b3a3f51cb1aabd2
+timeCreated: 1487258736
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: item_lego_boom_0
+    21300002: item_lego_boom_1
+    21300004: item_lego_boom_2
+    21300006: item_lego_boom_3
+    21300008: item_lego_boom_4
+    21300010: item_lego_boom_5
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: item_lego_boom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 43.5, y: 95}
+        - {x: -15.5, y: 95}
+        - {x: -33.5, y: 93}
+        - {x: -50.5, y: 58}
+        - {x: -50.5, y: 13}
+        - {x: -43.5, y: -4}
+        - {x: -19.5, y: -33}
+        - {x: 62.5, y: -33}
+        - {x: 80.5, y: -1}
+        - {x: 80.5, y: 45}
+        - {x: 74.5, y: 69}
+    - name: item_lego_boom_1
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -70.5, y: 0}
+        - {x: 51.5, y: 0}
+        - {x: 51.5, y: 101}
+        - {x: 50.5, y: 103}
+        - {x: -27.5, y: 103}
+        - {x: -115.5, y: 51}
+        - {x: -115.5, y: 21}
+      - - {x: -53.5, y: 124}
+        - {x: -66.5, y: 109}
+        - {x: -71.5, y: 100}
+        - {x: -71.5, y: 80}
+        - {x: -61.5, y: 63}
+        - {x: -33.5, y: 63}
+        - {x: -22.5, y: 87}
+        - {x: -22.5, y: 106}
+        - {x: -35.5, y: 124}
+      - - {x: 72.5, y: 116}
+        - {x: 53.5, y: 116}
+        - {x: 46.5, y: 103}
+        - {x: 46.5, y: 85}
+        - {x: 50.5, y: 73}
+        - {x: 85.5, y: 73}
+        - {x: 93.5, y: 84}
+        - {x: 93.5, y: 96}
+        - {x: 83.5, y: 115}
+    - name: item_lego_boom_2
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -74.5, y: 132}
+        - {x: -100.5, y: 83}
+        - {x: -100.5, y: 13}
+        - {x: -87.5, y: -1}
+        - {x: 80.5, y: -1}
+        - {x: 115.5, y: 13}
+        - {x: 115.5, y: 78}
+        - {x: -11.5, y: 132}
+      - - {x: 3.5, y: 113}
+        - {x: -5.5, y: 101}
+        - {x: -5.5, y: 82}
+        - {x: 0.5, y: 65}
+        - {x: 2.5, y: 63}
+        - {x: 24.5, y: 63}
+        - {x: 38.5, y: 68}
+        - {x: 42.5, y: 76}
+        - {x: 42.5, y: 99}
+        - {x: 33.5, y: 113}
+      - - {x: 81.5, y: 122}
+        - {x: 65.5, y: 122}
+        - {x: 52.5, y: 105}
+        - {x: 52.5, y: 85}
+        - {x: 54.5, y: 79}
+        - {x: 77.5, y: 74}
+        - {x: 86.5, y: 74}
+        - {x: 98.5, y: 81}
+        - {x: 98.5, y: 103}
+        - {x: 89.5, y: 121}
+    - name: item_lego_boom_3
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 23.5, y: 115}
+        - {x: 5.5, y: 115}
+        - {x: -6.5, y: 97}
+        - {x: -6.5, y: 78}
+        - {x: -4.5, y: 68}
+        - {x: -0.5, y: 66}
+        - {x: 31.5, y: 66}
+        - {x: 43.5, y: 85}
+        - {x: 43.5, y: 97}
+        - {x: 32.5, y: 114}
+      - - {x: -81.5, y: 132}
+        - {x: -85.5, y: 124}
+        - {x: -85.5, y: 95}
+        - {x: -83.5, y: 85}
+        - {x: -62.5, y: 74}
+        - {x: -46.5, y: 74}
+        - {x: -36.5, y: 84}
+        - {x: -36.5, y: 116}
+        - {x: -53.5, y: 132}
+      - - {x: 56.5, y: 99}
+        - {x: 56.5, y: 87}
+        - {x: 77.5, y: 75}
+        - {x: 89.5, y: 75}
+        - {x: 102.5, y: 80}
+        - {x: 102.5, y: 110}
+        - {x: 99.5, y: 123}
+        - {x: 86.5, y: 125}
+        - {x: 72.5, y: 125}
+        - {x: 58.5, y: 109}
+    - name: item_lego_boom_4
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 61.5, y: 66}
+        - {x: -73.5, y: 33}
+        - {x: -74.5, y: 31}
+        - {x: -74.5, y: 19}
+        - {x: -26.5, y: 7}
+        - {x: 30.5, y: 7}
+        - {x: 114.5, y: 42}
+        - {x: 114.5, y: 61}
+        - {x: 111.5, y: 66}
+      - - {x: 31.5, y: 105}
+        - {x: 5.5, y: 105}
+        - {x: -2.5, y: 97}
+        - {x: -2.5, y: 63}
+        - {x: 8.5, y: 55}
+        - {x: 31.5, y: 55}
+        - {x: 45.5, y: 64}
+        - {x: 45.5, y: 95}
+        - {x: 42.5, y: 96}
+      - - {x: -94.5, y: 112}
+        - {x: -98.5, y: 107}
+        - {x: -98.5, y: 88}
+        - {x: -78.5, y: 64}
+        - {x: -49.5, y: 64}
+        - {x: -37.5, y: 66}
+        - {x: -36.5, y: 67}
+        - {x: -36.5, y: 101}
+        - {x: -52.5, y: 112}
+      - - {x: 86.5, y: 115}
+        - {x: 70.5, y: 111}
+        - {x: 60.5, y: 97}
+        - {x: 60.5, y: 88}
+        - {x: 74.5, y: 66}
+        - {x: 98.5, y: 66}
+        - {x: 102.5, y: 67}
+        - {x: 108.5, y: 78}
+        - {x: 108.5, y: 95}
+        - {x: 100.5, y: 115}
+    - name: item_lego_boom_5
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 0
+        width: 231
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38.5, y: 58}
+        - {x: 7.5, y: 58}
+        - {x: -1.5, y: 53}
+        - {x: -1.5, y: 26}
+        - {x: 6.5, y: 12}
+        - {x: 39.5, y: 12}
+        - {x: 52.5, y: 27}
+        - {x: 52.5, y: 37}
+        - {x: 48.5, y: 53}
+      - - {x: -107.5, y: 67}
+        - {x: -111.5, y: 59}
+        - {x: -111.5, y: 36}
+        - {x: -92.5, y: 18}
+        - {x: -64.5, y: 18}
+        - {x: -49.5, y: 23}
+        - {x: -49.5, y: 60}
+        - {x: -75.5, y: 67}
+      - - {x: 91.5, y: 76}
+        - {x: 88.5, y: 75}
+        - {x: 82.5, y: 71}
+        - {x: 71.5, y: 59}
+        - {x: 71.5, y: 50}
+        - {x: 84.5, y: 30}
+        - {x: 109.5, y: 30}
+        - {x: 115.5, y: 34}
+        - {x: 115.5, y: 71}
+        - {x: 113.5, y: 76}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

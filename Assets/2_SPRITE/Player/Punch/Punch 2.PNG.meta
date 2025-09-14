@@ -1,0 +1,120 @@
+fileFormatVersion: 2
+guid: 61707686dc0ec374fbd862f3538cb89b
+timeCreated: 1485255737
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: Punch 2_0
+    21300002: Punch 2_1
+    21300004: Punch 2_2
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: Punch 2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 249
+        height: 156
+      alignment: 9
+      pivot: {x: 0.59, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 29.090012, y: 78}
+        - {x: 8.090012, y: 71}
+        - {x: -55.90999, y: -50}
+        - {x: -55.90999, y: -78}
+        - {x: 60.09001, y: -78}
+        - {x: 102.09001, y: -21}
+        - {x: 102.09001, y: 31}
+        - {x: 87.09001, y: 78}
+    - name: Punch 2_1
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 249
+        height: 156
+      alignment: 9
+      pivot: {x: 0.59, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -75.90997, y: 70}
+        - {x: -144.90997, y: 15}
+        - {x: -146.90997, y: 7}
+        - {x: -146.90997, y: -16}
+        - {x: -116.90997, y: -78}
+        - {x: 63.090027, y: -78}
+        - {x: 63.090027, y: -10}
+        - {x: 11.090027, y: 70}
+    - name: Punch 2_2
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 249
+        height: 156
+      alignment: 9
+      pivot: {x: 0.59, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 4.090027, y: 69}
+        - {x: -6.909973, y: 70}
+        - {x: -68.90997, y: 70}
+        - {x: -129.90997, y: 24}
+        - {x: -140.90997, y: 14}
+        - {x: -140.90997, y: -17}
+        - {x: -132.90997, y: -40}
+        - {x: -97.90997, y: -78}
+        - {x: 63.090027, y: -78}
+        - {x: 63.090027, y: -41}
+        - {x: 54.090027, y: 6}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,250 @@
+fileFormatVersion: 2
+guid: 2a2a23791fb7c7145aba18623763427c
+timeCreated: 1486300793
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: Weapon_Axe_Swing_0
+    21300002: Weapon_Axe_Swing_1
+    21300004: Weapon_Axe_Swing_2
+    21300006: Weapon_Axe_Swing_3
+    21300008: Weapon_Axe_Swing_4
+    21300010: Weapon_Axe_Swing_5
+    21300012: Weapon_Axe_Swing_6
+    21300014: Weapon_Axe_Swing_7
+    21300016: Weapon_Axe_Swing_8
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: Weapon_Axe_Swing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 86, y: -15.5}
+        - {x: 57, y: -15.5}
+        - {x: 39, y: -27.5}
+        - {x: 39, y: -49.5}
+        - {x: 49, y: -54.5}
+        - {x: 90, y: -54.5}
+        - {x: 109, y: -39.5}
+        - {x: 110, y: -36.5}
+        - {x: 110, y: -20.5}
+    - name: Weapon_Axe_Swing_1
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 418
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -119, y: 78.5}
+        - {x: -138, y: 74.5}
+        - {x: -167, y: 22.5}
+        - {x: -167, y: -26.5}
+        - {x: -145, y: -53.5}
+        - {x: -105, y: -56.5}
+        - {x: -93, y: -56.5}
+        - {x: -92, y: -54.5}
+        - {x: -73, y: 11.5}
+        - {x: -73, y: 78.5}
+    - name: Weapon_Axe_Swing_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 418
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -112, y: 82.5}
+        - {x: -125, y: 61.5}
+        - {x: -125, y: 41.5}
+        - {x: -71, y: 41.5}
+        - {x: -71, y: 69.5}
+        - {x: -85, y: 82.5}
+    - name: Weapon_Axe_Swing_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 209
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -48, y: 61.5}
+        - {x: -28, y: 61.5}
+        - {x: 5, y: 70.5}
+        - {x: 5, y: 85.5}
+        - {x: 4, y: 95.5}
+        - {x: -2, y: 98.5}
+        - {x: -35, y: 98.5}
+        - {x: -48, y: 84.5}
+    - name: Weapon_Axe_Swing_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 209
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -160, y: 48.5}
+        - {x: -166, y: 36.5}
+        - {x: -166, y: -33.5}
+        - {x: 115, y: -33.5}
+        - {x: 167, y: 6.5}
+        - {x: 167, y: 47.5}
+        - {x: 152, y: 48.5}
+    - name: Weapon_Axe_Swing_5
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 209
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 163, y: 31.5}
+        - {x: 129, y: 31.5}
+        - {x: 102, y: 18.5}
+        - {x: 102, y: -11.5}
+        - {x: 104, y: -13.5}
+        - {x: 107, y: -13.5}
+        - {x: 122, y: -6.5}
+        - {x: 158, y: 0.5}
+        - {x: 164, y: 4.5}
+        - {x: 164, y: 28.5}
+    - name: Weapon_Axe_Swing_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 123, y: 104.5}
+        - {x: 105, y: 88.5}
+        - {x: 105, y: 77.5}
+        - {x: 108, y: 74.5}
+        - {x: 121, y: 71.5}
+        - {x: 124, y: 71.5}
+        - {x: 121, y: 70.5}
+        - {x: 105, y: 60.5}
+        - {x: 105, y: 45.5}
+        - {x: 165, y: 45.5}
+        - {x: 165, y: 95.5}
+        - {x: 159, y: 104.5}
+    - name: Weapon_Axe_Swing_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -64, y: -76.5}
+        - {x: -40, y: -75.5}
+        - {x: -37, y: -73.5}
+        - {x: -37, y: -62.5}
+        - {x: -82, y: 104.5}
+        - {x: -145, y: 104.5}
+        - {x: -145, y: -70.5}
+        - {x: -131, y: -83.5}
+        - {x: -86, y: -101.5}
+        - {x: -57, y: -101.5}
+        - {x: -47, y: -94.5}
+        - {x: -52, y: -82.5}
+        - {x: -61, y: -76.5}
+    - name: Weapon_Axe_Swing_8
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 0
+        width: 334
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -83, y: -41.5}
+        - {x: -100, y: -65.5}
+        - {x: -103, y: -75.5}
+        - {x: -103, y: -93.5}
+        - {x: -98, y: -103.5}
+        - {x: -93, y: -104.5}
+        - {x: -49, y: -104.5}
+        - {x: -33, y: -96.5}
+        - {x: -33, y: -51.5}
+        - {x: -76, y: -41.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
